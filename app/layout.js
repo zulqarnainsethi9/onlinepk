@@ -20,6 +20,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
+  metadataBase: new URL(siteConfig.url),
   title: {
     default: `${siteConfig.name} | Wireless Earbuds & Electronics`,
     template: `%s | ${siteConfig.name}`,
@@ -33,13 +34,6 @@ export default function RootLayout({ children }) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <head>
-        <script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8468573803848359"
-          crossOrigin="anonymous"
-        />
-      </head>
       <body className="flex min-h-full flex-col bg-zinc-50 text-zinc-900">
         <CartProvider>
           <CatalogProvider>

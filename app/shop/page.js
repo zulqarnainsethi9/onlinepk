@@ -1,3 +1,4 @@
+import AdSense from "@/components/ads/AdSense";
 import ShopCatalog from "@/components/products/ShopCatalog";
 import SectionHeading from "@/components/ui/SectionHeading";
 
@@ -10,6 +11,7 @@ export const metadata = {
 export default function ShopPage() {
   return (
     <section className="py-14 sm:py-16">
+      <AdSense />
       <div className="mx-auto max-w-6xl space-y-10 px-4 sm:px-6 lg:px-8">
         <SectionHeading
           align="left"

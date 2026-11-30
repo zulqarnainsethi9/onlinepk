@@ -1,3 +1,4 @@
+import AdFreeGuard from "@/components/ads/AdFreeGuard";
 import CheckoutView from "@/components/checkout/CheckoutView";
 
 export const metadata = {
@@ -7,5 +8,10 @@ export const metadata = {
 };
 
 export default function CheckoutPage() {
-  return <CheckoutView />;
+  return (
+    <>
+      <AdFreeGuard />
+      <CheckoutView />
+    </>
+  );
 }

@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useParams } from "next/navigation";
+import AdFreeGuard from "@/components/ads/AdFreeGuard";
 import AddToCartButton from "@/components/cart/AddToCartButton";
 import { useCatalog } from "@/components/catalog/CatalogProvider";
 import ProductGallery from "@/components/products/ProductGallery";
@@ -9,9 +9,7 @@ import ButtonLink from "@/components/ui/ButtonLink";
 import { getWhatsAppUrl, siteConfig } from "@/data/site";
 import { formatPrice } from "@/lib/utils";
 
-export default function ProductDetail() {
-  const params = useParams();
-  const slug = typeof params.slug === "string" ? params.slug : "";
+export default function ProductDetail({ slug }) {
   const { products } = useCatalog();
 
   if (products === null) {
@@ -29,6 +27,7 @@ export default function ProductDetail() {
   if (!product) {
     return (
       <section className="py-16">
+        <AdFreeGuard />
         <div className="mx-auto max-w-xl px-4 text-center sm:px-6">
           <p className="text-sm font-medium tracking-wide text-blue-600 uppercase">
             Product

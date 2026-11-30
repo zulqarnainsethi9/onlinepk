@@ -1,8 +1,10 @@
+import AdFreeGuard from "@/components/ads/AdFreeGuard";
 import ButtonLink from "@/components/ui/ButtonLink";
 
 export default function NotFound() {
   return (
     <section className="flex flex-1 items-center py-20">
+      <AdFreeGuard />
       <div className="mx-auto max-w-xl px-4 text-center sm:px-6">
         <p className="text-sm font-medium tracking-wide text-blue-600 uppercase">
           404

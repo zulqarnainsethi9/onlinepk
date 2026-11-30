@@ -1,4 +1,5 @@
 import { Suspense } from "react";
+import AdFreeGuard from "@/components/ads/AdFreeGuard";
 import TrackParcel from "@/components/track/TrackParcel";
 
 export const metadata = {
@@ -8,16 +9,19 @@ export const metadata = {
 
 export default function TrackParcelPage() {
   return (
-    <Suspense
-      fallback={
-        <section className="py-16">
-          <p className="mx-auto max-w-xl px-4 text-sm text-zinc-500">
-            Loading tracker…
-          </p>
-        </section>
-      }
-    >
-      <TrackParcel />
-    </Suspense>
+    <>
+      <AdFreeGuard />
+      <Suspense
+        fallback={
+          <section className="py-16">
+            <p className="mx-auto max-w-xl px-4 text-sm text-zinc-500">
+              Loading tracker…
+            </p>
+          </section>
+        }
+      >
+        <TrackParcel />
+      </Suspense>
+    </>
   );
 }

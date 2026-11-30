@@ -1,3 +1,4 @@
+import AdFreeGuard from "@/components/ads/AdFreeGuard";
 import ButtonLink from "@/components/ui/ButtonLink";
 import { siteConfig } from "@/data/site";
 
@@ -10,6 +11,7 @@ export const metadata = {
 export default function ContactPage() {
   return (
     <section className="py-14 sm:py-16">
+      <AdFreeGuard />
       <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl space-y-4">
           <p className="text-sm font-medium tracking-wide text-blue-600 uppercase">

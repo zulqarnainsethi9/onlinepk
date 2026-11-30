@@ -4,7 +4,7 @@ import { siteConfig } from "@/data/site";
 export default function Footer() {
   return (
     <footer className="mt-auto border-t border-zinc-200 bg-zinc-50">
-      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 lg:grid-cols-3 lg:px-8">
+      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 sm:grid-cols-2 lg:grid-cols-4 lg:px-8">
         <div className="space-y-3">
           <p className="text-xl font-semibold tracking-tight text-zinc-900">
             {siteConfig.name}
@@ -20,6 +20,24 @@ export default function Footer() {
           </p>
           <ul className="mt-4 space-y-2">
             {siteConfig.navLinks.map((link) => (
+              <li key={link.href}>
+                <Link
+                  href={link.href}
+                  className="text-sm text-zinc-600 transition-colors hover:text-blue-600"
+                >
+                  {link.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div>
+          <p className="text-sm font-semibold tracking-wide text-zinc-900 uppercase">
+            Help &amp; Policies
+          </p>
+          <ul className="mt-4 space-y-2">
+            {siteConfig.infoLinks.map((link) => (
               <li key={link.href}>
                 <Link
                   href={link.href}

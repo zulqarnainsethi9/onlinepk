@@ -17,9 +17,16 @@ export const siteConfig = {
   navLinks: [
     { label: "Home", href: "/" },
     { label: "Shop", href: "/shop" },
+    { label: "Guides", href: "/guides" },
     { label: "About", href: "/about" },
     { label: "Track", href: "/track-parcel" },
     { label: "Contact", href: "/contact" },
+  ],
+  infoLinks: [
+    { label: "FAQ", href: "/faq" },
+    { label: "Orders & Delivery", href: "/orders-and-delivery" },
+    { label: "Privacy Policy", href: "/privacy-policy" },
+    { label: "Terms of Service", href: "/terms" },
   ],
   announcement: "Wireless earbuds in PKR. Checkout on the site and track your order.",
 };
